@@ -1,0 +1,39 @@
+.header{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    margin-bottom:20px;
+}
+
+.title{
+    text-align:center;
+}
+
+.title h2{
+    margin:0;
+    font-family:"Times New Roman", serif;
+    font-size:28px;
+}
+
+.title p{
+    margin-top:5px;
+    font-size:18px;
+}
+
+.logo{
+    position:absolute;
+    right:0;
+    width:90px;
+    height:90px;
+}
+Compose
+Write to Clive Owen Ilagan
+
+.hello {  
+background-color: red
+
+}
+

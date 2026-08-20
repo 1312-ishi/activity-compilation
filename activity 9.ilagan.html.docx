@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<head>
+  <body>
+    <title>Forms</title>
+    
+  
+    <title>Student Information Form</title>
+</head>
+
+<body>
+
+    <form>
+
+        <h1>Student Information Form</h1>
+        <p>Senior High School Enrollment — Grade 11</p>
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <br>
+
+            <div>
+                <img src="profile.png" alt="Profile Picture" width="180">
+            </div>
+
+            <br>
+
+            <label for="firstName">First Name</label>
+            <br>
+            <input type="text" id="firstName" name="firstName"
+                   placeholder="Enter First Name" required>
+
+            <br><br>
+
+            <label for="lastName">Last Name</label>
+            <br>
+            <input type="text" id="lastName" name="lastName"
+                   placeholder="Enter Last Name" required>
+
+            <br><br>
+
+            <label for="middleName">Middle Initial</label>
+            <br>
+            <input type="text" id="middleName" name="middleName"
+                   placeholder="Enter Middle Name">
+
+            <br><br>
+
+            <label for="email">Email Address</label>
+            <br>
+            <input type="email" id="email" name="email"
+                   placeholder="you@example.com" required>
+
+            <br><br>
+
+            <label for="password">Password</label>
+            <br>
+            <input type="password" id="password" name="password"
+                   placeholder="Create a password" required>
+
+            <br><br>
+
+            <label for="age">Age</label>
+            <br>
+            <input type="number" id="age" name="age"
+                   placeholder="e.g. 16" min="1" max="100" required>
+
+            <br><br>
+
+            <label for="birthday">Birthday</label>
+            <br>
+            <input type="date" id="birthday" name="birthday" required>
+
+            <br><br>
+
+            <label for="contact">Contact Number</label>
+            <br>
+            <input type="tel" id="contact" name="contact"
+                   placeholder="09XXXXXXXXX" required>
+
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+ 
+
+
+<fieldset>
+
+<legend>student information</legend> <br>
+
+<form>
+    <label>Student Id</label>
+    <input type="number" required placeholder="ex:3467M00...eg."> <br>
+    
+    <label>grade level</label>
+    <select id = "grade level" name ="grade level" required>
+        <option>7</option>
+        <option>8</option>
+        <option>9</option>
+        <option>10</option>
+        <option>11</option>
+        
+    </select>
+    <br><br>
+    
+    <label>Strand</label>
+    <br>
+    <select id="strand" name="strand" required>
+        
+        <option>STEM</option>
+        <option>HUMMS</option>
+        <option>ABM</option>
+        <option>TVL</option>
+    </select>
+    </fieldset>
+    <br><br>
+    
+    <fieldset>
+        <legend>Additional information</legend>
+        
+        <label>Gender</label> <br>
+        <Input type="Radio" name="Gender" value="Male">Male
+        <input type="radio" nsme="Gender" value="female">Female
+        <input type="radio" name="Gender" value="Prefer not to say">Prefer not to say
+        <br><br>
+        
+        <label>Hobbies</label> <br>
+        <input type="checkbox" name="hobbies">Reading
+        <input type="checkbox" name="hobbies">Coding
+        <input type="checkbox" name="hobbies">Playing sports
+        <input type="checkbox" name="hobbies">Watching movies <br>
+        <input type="checkbox" name="hobbies">Playing Games
+        <input type="checkbox" name="Hobbies">Music
+        
+        <Label>Complete Address</Label>
+        <input placeholder=""> <br>
+        <small>Maximum of 250 characters</small>
+       
+    </fieldset>
+    
+    <input type="submit" value="Submit">
+
+        <input type="reset" value="Reset">
+    
+    
+</form>
+
+
+    </form>
+</fieldset>
+
+</body>
+</html>
